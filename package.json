@@ -81,6 +81,9 @@
       "scripts": {
         "install": "echo \"skipping native build (postinstall handles this)\""
       }
+    },
+    "openclaw": {
+      "tar": "^8.0.2"
     }
   },
   "dependencies": {}
